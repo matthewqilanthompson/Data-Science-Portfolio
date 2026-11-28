@@ -19,11 +19,11 @@ I clean, validate and analyze research and health data. Before data science I sp
 
 ## <img src="assets/icons/projects.png" width="32" height="32" alt=""> Start here
 
-| If you have one minute | What it shows |
-|---|---|
-| [**Readmission model: catching a data leak**](#healthcare-readmission-prediction) | An early model scored a perfect 1.0. I treated that as a bug, found the leaked target data, and re-validated to ROC AUC 0.858 on a held-out test |
-| [**Healthcare SQL database**](#healthcare-analytics-with-sql) | An 8-table database built from synthetic health records, with 6 documented SQL reports and a documented data-quality check |
-| [**REU poster: microbes on marine snow**](#microbial-abundance-on-marine-snow-nsf-reu) | Lab counts from 63 sample tubes, analyzed in R, and a result that did not match a published study |
+| If you have one minute | What it shows | Open the work |
+|---|---|---|
+| [**Readmission model: catching a data leak**](#healthcare-readmission-prediction) | An early model scored a perfect 1.0. I treated that as a bug, found the leaked target data, and re-validated to ROC AUC 0.858 on a held-out test | [Analysis notebook](./projects/data-science/foundation-of-data-science/final_project_process.ipynb) |
+| [**Healthcare SQL database**](#healthcare-analytics-with-sql) | An 8-table database built from synthetic health records, with 6 documented SQL reports and a documented data-quality check | [Provider-utilization query](./projects/database-systems/sql-nosql-databases-info579/sql/analytical_reports/7_1_provider_utilization.sql) |
+| [**REU poster: microbes on marine snow**](#microbial-abundance-on-marine-snow-nsf-reu) | Lab counts from 63 sample tubes, analyzed in R, and a result that did not match a published study | [Research poster (PDF)](./projects/research/reu-marine-snow/REU-Marine-Snow-Poster-Thompson.pdf) |
 
 Each project below follows the same order: the question, the data, what I did, the result and its limits.
 
