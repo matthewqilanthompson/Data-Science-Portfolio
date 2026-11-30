@@ -90,6 +90,8 @@ Each project below follows the same order: the question, the data, what I did, t
 
 **Result:** no correlation between particle size and abundance. Abundance fell until about 300 m and then rose again in deep water, which did not match a published study (Bergauer et al. 2018); I named possible reagent contamination as one explanation.
 
+**Honors thesis:** re-analyzing the data with negative controls for my thesis, I found more contamination than the summer analysis suggested and revised my conclusion. [Thesis summary →](./projects/research/reu-marine-snow/#the-honors-thesis-2023)
+
 <p align="center"><a href="./projects/research/reu-marine-snow/images/fig3-abundance-by-depth.png"><img src="./projects/research/reu-marine-snow/images/fig3-abundance-by-depth.png" width="420" alt="Bacterial abundance by depth, colored by sampling site and sized by particle size"></a><br><sub>Bacterial abundance by depth, from the poster</sub></p>
 
 **Tech**: R • Excel • epifluorescence microscopy · [Read the project →](./projects/research/reu-marine-snow/) · [Poster (PDF)](./projects/research/reu-marine-snow/REU-Marine-Snow-Poster-Thompson.pdf)
