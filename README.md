@@ -102,7 +102,7 @@ Each project below follows the same order: the question, the data, what I did, t
 
 **Question:** does the temperature a grasshopper grows up in change its adult coloration and behavior? · _Post-baccalaureate research, Oklahoma State University, 2023-2024 · Poster at the 2024 Society for Integrative and Comparative Biology (SICB) Conference, with Michael Reichert_
 
-**What I did:** ran a temperature experiment on *Syrbula admirabilis* (juveniles reared at 28°C vs. 34°C), quantifying body color with photo analysis and spectrophotometry and measuring repeated behavior trials. Extracted, cleaned, and validated 174 raw spectral files in R with the `pavo` package (300–700 nm), built the statistical models in R (regression, analysis of variance, repeatability), and wrote a Python script that automated a recurring data-prep task.
+**What I did:** ran a temperature experiment on *Syrbula admirabilis* (juveniles reared at 28°C vs. 34°C), quantifying body color with photo analysis and spectrophotometry and measuring repeated behavior trials. Used the R package `pavo` to extract, clean and validate 174 raw spectral files (300–700 nm), used statistical models in R (principal components analysis, linear models, mixed-effects Cox survival models and repeatability), and designed an AI-assisted Python data-entry tool that replaced manual spreadsheet entry and reduced errors.
 
 **Status:** the poster presented interim results while the study was still in progress; the final analysis is in a co-authored manuscript, currently under peer review, so the data is not posted here.
 
