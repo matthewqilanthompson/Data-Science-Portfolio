@@ -2,7 +2,7 @@
 
 **NSF Research Experiences for Undergraduates (REU), Maryland Sea Grant (Horn Point Laboratory, University of Maryland Center for Environmental Science)** · Summer 2022, extended into a year-long Honors thesis at Gallaudet University (2022-2023)
 
-**[Read the poster (PDF)](./REU-Marine-Snow-Poster-Thompson.pdf)**
+**[Read the poster (PDF)](./REU-Marine-Snow-Poster-Thompson.pdf)** · **[Read the honors thesis at Gallaudet](https://ida.gallaudet.edu/honors_capstones/97/)**
 
 ## The question
 
@@ -30,12 +30,12 @@ Marine snow, the sinking flakes of organic debris in the ocean, carries carbon a
 
 ## The Honors thesis (2023)
 
-I extended the summer project into a year-long Honors thesis at Gallaudet University, *Analysis of Microbial Abundance on Marine Snow in the Deep Ocean*. The full thesis is not posted here because it draws on unpublished data from the Cram lab; [email me](mailto:matthewqilanthompson.work@gmail.com) for a copy.
+I extended the summer project into a year-long Honors thesis at Gallaudet University, *Analysis of Microbial Abundance on Marine Snow in the Deep Ocean*.
 
 What the thesis added:
 
 - **The counting method in full.** Cells were counted on a known fraction of a 10 × 10 counting grid, ten times per sample, then scaled up to the whole filter area and divided by the volume filtered to give cells per mL. I did the calculations in Excel and rebuilt the figures in R.
-- **A second mismatch with published work.** Besides the depth pattern (Bergauer et al. 2018), the particle-size result did not match Chesapeake Bay work that found most microbes on smaller particles (Cram et al. 2021). One possible reason: that study normalized for the logarithmic spacing of the size classes, and mine did not.
+- **How particle size affected the comparison.** In their [February 2023 Chesapeake Bay preprint](https://doi.org/10.22541/essoar.167591122.27963248/v1), Cram and colleagues found more microbes in the smaller particle-size classes. My counts were similar across classes. I considered whether the difference arose because the Chesapeake Bay team adjusted for the width of each size class and I used the counts without that adjustment. Their [journal article](https://doi.org/10.1111/1462-2920.16557) appeared in *Environmental Microbiology* in January 2024.
 - **A revised conclusion about contamination.** My summer abstract judged most counts higher than the negative controls and likely real. Re-analyzing for the thesis, I found the negative controls held about a quarter of the counts in the particle samples, and more than a few deep-water samples. I concluded that at least some of the data needed re-analyzing with clean reagents before any final interpretation.
 
 The most useful thing the thesis taught me was to let a control change my conclusion.
